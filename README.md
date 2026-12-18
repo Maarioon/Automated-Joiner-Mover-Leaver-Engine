@@ -1,4 +1,4 @@
-# iam-jml-automation
+# Automated-Joiner-Mover-Leaver-Engine
 
 Joiner / Mover / Leaver reconciliation between an HR export and Okta. HR is the source of truth for *who should have an account and which department they are in*; this job makes the identity provider agree with it and writes an audit record for every decision.
 

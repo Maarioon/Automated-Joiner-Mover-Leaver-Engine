@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "iam-jml-automation"
+name = "Automated-Joiner-Mover-Leaver-Engine"
 version = "0.3.0"
 description = "Joiner/Mover/Leaver reconciliation between an HR feed and Okta"
 requires-python = ">=3.10"
