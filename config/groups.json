@@ -1,0 +1,10 @@
+{
+  "baseline_groups": ["all-employees", "sso-users"],
+  "departments": {
+    "Engineering": ["eng-all", "github-users"],
+    "Finance": ["fin-all", "netsuite-users"],
+    "Sales": ["sales-all", "salesforce-users"],
+    "People": ["people-all", "workday-users"],
+    "Security": ["sec-all", "eng-all", "splunk-users"]
+  }
+}

@@ -1,0 +1,6 @@
+employee_id,first_name,last_name,email,department,status
+1001,Dana,Whitfield,dana.whitfield@example.com,Engineering,Active
+1002,Ravi,Menon,ravi.menon@example.com,Finance,Active
+1003,Sam,Ortiz,sam.ortiz@example.com,Engineering,Terminated
+1004,Priya,Nair,priya.nair@example.com,Security,DepartmentChange
+1005,Lena,Hoffmann,lena.hoffmann@example.com,Sales,Active
