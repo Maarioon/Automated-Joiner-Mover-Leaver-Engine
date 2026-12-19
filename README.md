@@ -1,5 +1,7 @@
 # Automated-Joiner-Mover-Leaver-Engine
 
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+
 Joiner / Mover / Leaver reconciliation between an HR export and Okta. HR is the source of truth for *who should have an account and which department they are in*; this job makes the identity provider agree with it and writes an audit record for every decision.
 
 ![Architecture](docs/architecture.svg)
